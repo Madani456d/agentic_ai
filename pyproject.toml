@@ -1,0 +1,5 @@
+# Only used if the API is deployed to Vercel. If the API runs on Render, this file can be deleted.
+# NOTE: backend code imports `app.*` (run from backend/), so this entrypoint will not resolve
+# unless Vercel's Root Directory is set to `backend` and the entrypoint is `app.main:app`.
+[tool.vercel]
+entrypoint = "backend.app.main:app"
